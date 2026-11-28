@@ -1,12 +1,10 @@
 # NasgorSU
-<p align='right'>
+<p align='center'>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="NasgorSU_Dark.png">
+    <source media="(prefers-color-scheme: dark)" srcset="NasgorSU_Full.png">
     <img src="NasgorSU_Full.png" width="220px" alt="NasgorSU Icon">
   </picture>
 </p>
-
-Formerly known as: ReSukiSU
 
 **English** | [简体中文](./zh/README.md)
 
@@ -61,14 +59,6 @@ If you want to submit a translation for the manager, please go to [Weblate](http
 - The file in the “kernel” directory is under [GPL-2.0-only](https://www.gnu.org/licenses/old-licenses/gpl-2.0.en.html) license.
 - The NasgorSU logo and icon artwork (`docs/NasgorSU_*.png` and the launcher icons in `manager/app/src/main/res/drawable-nodpi/`) are specific to this project.
 - Except for the kernel directory and the artwork mentioned above, all other parts are under [GPL-3.0 or later](https://www.gnu.org/licenses/gpl-3.0.html) license.
-
-## Localization
-
-Help translate NasgorSU on Weblate:
-
-https://hosted.weblate.org/engage/nasgorsu/
-
-[![Localization Status](https://hosted.weblate.org/widget/nasgorsu/multi-auto.svg)](https://hosted.weblate.org/engage/nasgorsu/)
 
 ## Credit
 
